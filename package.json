@@ -1,0 +1,7 @@
+{
+  "name": "30dlc-category-change-form",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
